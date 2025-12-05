@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../Lista projektów - zadanie"
+		},
+		{
+			"path": "../Zadanie motoryzacja - strona"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Halloween - portfolio"
+	}
+}
